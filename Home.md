@@ -4,7 +4,8 @@
                                 
 
 ## 목차
-## [Home](#2023OSS_MiniProject)
+## [Home](2023OSS_MiniProject)
 
 # 1. 기능
 * [서비스 구현](서비스상세)
+* [기능 구현](기능구현)
