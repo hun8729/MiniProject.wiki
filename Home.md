@@ -5,3 +5,5 @@
 
 ## 목차
 ## [Home](#2023OSS_MiniProject)
+
+# 1. 기능
