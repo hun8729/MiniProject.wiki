@@ -16,3 +16,6 @@
 * [협업 컨벤션](협업_컨벤션)
 * [프로젝트 참여자](프로젝트_참여자)
 
+# made by
+* 박지훈 [hun8729 GITHUB LINK](https://github.com/hun8729)
+* 심성환 [hwan129 GITHUB LINK](https://github.com/hwan129)
